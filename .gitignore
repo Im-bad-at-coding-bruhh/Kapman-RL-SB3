@@ -1,0 +1,13 @@
+# Training outputs
+kapman_tb_logs/
+checkpoints_v3/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Large archives
+*.zip
